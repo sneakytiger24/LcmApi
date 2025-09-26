@@ -1,3 +1,5 @@
+using System.Numerics;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -23,58 +25,90 @@ app.MapStaticAssets();
 app.MapRazorPages()
    .WithStaticAssets();
 
-static long CalculateLCM(long x, long y)
+static BigInteger CalculateGCD(BigInteger a, BigInteger b)
 {
-    long max = Math.Max(x, y);
-    long lcm = max;
-
-    while (true)
+    // Euclidean algorithm for GCD
+    while (b != 0)
     {
-        if (lcm % x == 0 && lcm % y == 0)
-        {
-            return lcm;
-        }
-        lcm += max;
+        BigInteger temp = b;
+        b = a % b;
+        a = temp;
     }
+    return BigInteger.Abs(a);
 }
 
-static bool IsNaturalNumber(int number)
+static BigInteger CalculateLCM(BigInteger x, BigInteger y)
+{
+    if (x == 0 || y == 0)
+    {
+        return 0;
+    }
+
+    // LCM(a,b) = |a*b| / GCD(a,b)
+    BigInteger gcd = CalculateGCD(x, y);
+    return BigInteger.Abs(x * y) / gcd;
+}
+
+static bool IsNaturalNumber(BigInteger number)
 {
     return number >= 0;
 }
 
 app.MapGet("/yernur_sabyrzhanov_gmail_com", (string? x, string? y) =>
 {
-    int ExtractNumber(string? value)
+    BigInteger ExtractNumber(string? value)
     {
         if (string.IsNullOrWhiteSpace(value)) return -1;
         value = value.Trim();
         if (value.StartsWith("{") && value.EndsWith("}"))
         {
-            value = value.Substring(1, value.Length - 2);
+            value = value.Substring(1, value.Length - 2).Trim();
         }
-        return int.TryParse(value, out int result) ? result : -1;
-    }
 
-    int xVal = ExtractNumber(x);
-    int yVal = ExtractNumber(y);
-
-    if (!IsNaturalNumber(xVal) || !IsNaturalNumber(yVal))
-    {
-        return "NaN";
-    }
-
-    if (xVal == 0 || yVal == 0)
-    {
-        return "0";
+        // Handle very large numbers
+        if (BigInteger.TryParse(value, out BigInteger result))
+        {
+            return result;
+        }
+        return -1;
     }
 
     try
     {
-        long lcm = CalculateLCM(xVal, yVal);
+        BigInteger xVal = ExtractNumber(x);
+        BigInteger yVal = ExtractNumber(y);
+
+        // Check if parsing failed
+        if (xVal == -1 || yVal == -1)
+        {
+            return "NaN";
+        }
+
+        // Check if numbers are natural numbers (>= 0)
+        if (!IsNaturalNumber(xVal) || !IsNaturalNumber(yVal))
+        {
+            return "NaN";
+        }
+
+        // Handle zero case
+        if (xVal == 0 || yVal == 0)
+        {
+            return "0";
+        }
+
+        // Calculate LCM
+        BigInteger lcm = CalculateLCM(xVal, yVal);
         return lcm.ToString();
     }
-    catch
+    catch (OverflowException)
+    {
+        return "Number too large";
+    }
+    catch (FormatException)
+    {
+        return "NaN";
+    }
+    catch (Exception)
     {
         return "NaN";
     }

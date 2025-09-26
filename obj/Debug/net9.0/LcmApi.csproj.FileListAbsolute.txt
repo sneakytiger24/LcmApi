@@ -14,6 +14,7 @@
 /home/sneakytiger24/Desktop/LcmApi/obj/Debug/net9.0/LcmApi.MvcApplicationPartsAssemblyInfo.cache
 /home/sneakytiger24/Desktop/LcmApi/obj/Debug/net9.0/LcmApi.RazorAssemblyInfo.cache
 /home/sneakytiger24/Desktop/LcmApi/obj/Debug/net9.0/LcmApi.RazorAssemblyInfo.cs
+/home/sneakytiger24/Desktop/LcmApi/obj/Debug/net9.0/LcmApi.sourcelink.json
 /home/sneakytiger24/Desktop/LcmApi/obj/Debug/net9.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
 /home/sneakytiger24/Desktop/LcmApi/obj/Debug/net9.0/scopedcss/bundle/LcmApi.styles.css
 /home/sneakytiger24/Desktop/LcmApi/obj/Debug/net9.0/scopedcss/projectbundle/LcmApi.bundle.scp.css

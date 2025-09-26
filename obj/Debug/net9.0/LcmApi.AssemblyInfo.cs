@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LcmApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+54ea3b8e4a35916ae1af177fc638b17e1ac631ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("LcmApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LcmApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

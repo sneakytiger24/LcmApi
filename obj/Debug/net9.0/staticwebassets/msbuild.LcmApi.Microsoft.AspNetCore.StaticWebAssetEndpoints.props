@@ -40,13 +40,13 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\LcmApi.w1120ww2g0.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-1HF042DtDLpLkeAbWNYkNpZ6ywoe0emscyz\u002BXEpUbEw="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1075"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221HF042DtDLpLkeAbWNYkNpZ6ywoe0emscyz\u002BXEpUbEw=\u0022"},{"Name":"Last-Modified","Value":"Fri, 26 Sep 2025 15:50:33 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1075"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221HF042DtDLpLkeAbWNYkNpZ6ywoe0emscyz\u002BXEpUbEw=\u0022"},{"Name":"Last-Modified","Value":"Fri, 26 Sep 2025 18:14:16 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/LcmApi/LcmApi.w1120ww2g0.bundle.scp.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\LcmApi.w1120ww2g0.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"w1120ww2g0"},{"Name":"integrity","Value":"sha256-1HF042DtDLpLkeAbWNYkNpZ6ywoe0emscyz\u002BXEpUbEw="},{"Name":"label","Value":"_content/LcmApi/LcmApi.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1075"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221HF042DtDLpLkeAbWNYkNpZ6ywoe0emscyz\u002BXEpUbEw=\u0022"},{"Name":"Last-Modified","Value":"Fri, 26 Sep 2025 15:50:33 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1075"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221HF042DtDLpLkeAbWNYkNpZ6ywoe0emscyz\u002BXEpUbEw=\u0022"},{"Name":"Last-Modified","Value":"Fri, 26 Sep 2025 18:14:16 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/LcmApi/lib/bootstrap/dist/css/bootstrap-grid.bqjiyaj88i.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.css'))</AssetFile>
